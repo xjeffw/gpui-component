@@ -32,10 +32,10 @@ gpui-component-macros = { path = "crates/macros", version = "0.5.1" }
 gpui-component-assets = { path = "crates/assets", version = "0.5.1" }
 story = { path = "crates/story" }
 
-gpui = { git = "https://github.com/xjeffw/gpui-ce.git", rev = "86b02f65eea1b103ef71cbf026f1c4853d6bd333" }
-gpui_platform = { git = "https://github.com/xjeffw/gpui-ce.git", rev = "86b02f65eea1b103ef71cbf026f1c4853d6bd333", features = ["font-kit", "x11", "wayland", "runtime_shaders"] }
-gpui_web = { git = "https://github.com/xjeffw/gpui-ce.git", rev = "86b02f65eea1b103ef71cbf026f1c4853d6bd333" }
-gpui_macros = { git = "https://github.com/xjeffw/gpui-ce.git", rev = "86b02f65eea1b103ef71cbf026f1c4853d6bd333" }
+gpui = { git = "https://github.com/xjeffw/gpui-ce.git", rev = "7e87a2cf29c2e945e35ad7f464a14947c27090b5" }
+gpui_platform = { git = "https://github.com/xjeffw/gpui-ce.git", rev = "7e87a2cf29c2e945e35ad7f464a14947c27090b5", features = ["font-kit", "x11", "wayland", "runtime_shaders"] }
+gpui_web = { git = "https://github.com/xjeffw/gpui-ce.git", rev = "7e87a2cf29c2e945e35ad7f464a14947c27090b5" }
+gpui_macros = { git = "https://github.com/xjeffw/gpui-ce.git", rev = "7e87a2cf29c2e945e35ad7f464a14947c27090b5" }
 http_client = { git = "https://github.com/zed-industries/zed" }
 reqwest_client = { git = "https://github.com/zed-industries/zed" }
 sum-tree = { version = "0.2.0", package = "zed-sum-tree" }
